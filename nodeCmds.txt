@@ -1,0 +1,9 @@
+npm install package-name --save-dev
+this command used to install packages only for dev puporses
+#Note when we do npm install package-name command it add two files and one folder
+    1.package.json -> installed package registered here
+    2.package-lock.json -> additional information about the installed package (meta data)
+    3.node_modules (folder) -> contain files of installed packages
+npm update package-name -> update packages
+
+npm uninstall package -> delete the package
